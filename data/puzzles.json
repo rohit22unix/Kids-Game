@@ -1,0 +1,52 @@
+[
+  {
+    "word": "apple",
+    "clue": "A common fruit that can be red or green.",
+    "difficulty": "easy"
+  },
+  {
+    "word": "pizza",
+    "clue": "A cheesy dish with slices and toppings.",
+    "difficulty": "easy"
+  },
+  {
+    "word": "tiger",
+    "clue": "A big striped wild cat.",
+    "difficulty": "easy"
+  },
+  {
+    "word": "soccer",
+    "clue": "A sport played by kicking a ball into a goal.",
+    "difficulty": "easy"
+  },
+  {
+    "word": "canada",
+    "clue": "A country north of the United States.",
+    "difficulty": "medium"
+  },
+  {
+    "word": "mango",
+    "clue": "A sweet tropical fruit with a big seed.",
+    "difficulty": "easy"
+  },
+  {
+    "word": "train",
+    "clue": "A long vehicle that runs on tracks.",
+    "difficulty": "easy"
+  },
+  {
+    "word": "robot",
+    "clue": "A machine that can do tasks automatically.",
+    "difficulty": "easy"
+  },
+  {
+    "word": "jupiter",
+    "clue": "The biggest planet in our solar system.",
+    "difficulty": "medium"
+  },
+  {
+    "word": "volcano",
+    "clue": "A mountain that can erupt with lava.",
+    "difficulty": "hard"
+  }
+]

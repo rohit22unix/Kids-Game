@@ -1,0 +1,144 @@
+body {
+	font-family: Arial, sans-serif;
+	background: linear-gradient(to bottom, #fff3b0, #ffcf70);
+	text-align: center;
+	padding: 20px;
+	margin: 0;
+}
+
+h1 {
+	color: #333;
+	margin-top: 10px;
+}
+
+.tagline {
+	max-width: 860px;
+	margin: 6px auto 14px;
+	font-size: 18px;
+	font-weight: bold;
+	color: #8a2f2f;
+}
+
+.menu-page,
+.game-page {
+	max-width: 920px;
+	margin: 0 auto;
+}
+
+.menu-subtitle {
+	font-size: 20px;
+	margin: 8px 0 22px;
+	color: #4b4b4b;
+}
+
+.menu-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 18px;
+	margin-top: 12px;
+}
+
+.menu-card {
+	display: block;
+	text-decoration: none;
+	color: #222;
+	background: #fff;
+	border-radius: 20px;
+	padding: 24px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+	transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.menu-card:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.22);
+}
+
+.menu-card h2 {
+	margin-top: 0;
+	font-size: 28px;
+}
+
+.back-link {
+	display: inline-block;
+	margin: 8px 0 16px;
+	text-decoration: none;
+	font-weight: bold;
+	color: #1f4e79;
+}
+
+.back-link:hover {
+	text-decoration: underline;
+}
+
+.game-box {
+	background: white;
+	border-radius: 20px;
+	padding: 20px;
+	margin: 20px auto;
+	max-width: 600px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+button {
+	font-size: 20px;
+	padding: 12px 18px;
+	margin: 8px;
+	border: none;
+	border-radius: 12px;
+	background: #ff8c42;
+	color: white;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #ff6b00;
+}
+
+.result {
+	font-size: 22px;
+	font-weight: bold;
+	margin-top: 15px;
+}
+
+.word {
+	font-size: 34px;
+	letter-spacing: 8px;
+	margin: 20px;
+	font-weight: bold;
+}
+
+.keyboard button {
+	font-size: 16px;
+	padding: 8px 12px;
+	background: #4a90e2;
+}
+
+.controls-row {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+	margin: 10px 0;
+}
+
+select {
+	font-size: 16px;
+	padding: 8px 10px;
+	border-radius: 8px;
+	border: 1px solid #ccc;
+}
+
+.hint {
+	background: #8e44ad;
+	font-size: 16px;
+}
+
+.hint:hover {
+	background: #71368a;
+}
+
+.reset {
+	background: #2ecc71;
+}

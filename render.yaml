@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: the-fun-game-zone
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run_webapp.py
+    autoDeploy: true

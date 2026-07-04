@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE FUN GAME ZONE - Guess The Word</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="game-page">
+    <h1>THE FUN GAME ZONE</h1>
+    <p class="tagline">This game zone is exclusively for Shaurya, Vihaan, Nash, Blake, Carter and Aadhyaan - Dedicated to their friendship ❤️❤️❤️</p>
+    <a class="back-link" href="/">Back To Game Select</a>
+
+    <div class="game-box">
+      <h2>Guess The Word</h2>
+      <p>Guess the secret word.</p>
+
+      <div class="controls-row">
+        <label for="difficultySelect">Difficulty:</label>
+        <select id="difficultySelect">
+          <option value="all">All</option>
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </div>
+
+      <p id="clueDisplay">Clue:</p>
+      <div class="word" id="wordDisplay"></div>
+      <p id="livesDisplay">Lives: ******</p>
+      <p id="messageDisplay"></p>
+
+      <div class="keyboard" id="keyboard"></div>
+
+      <div class="controls-row">
+        <button class="hint" id="hintButton">Hint Letter (-1 life)</button>
+        <button class="reset" id="newWordButton">New Word</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="{{ url_for('static', filename='word-game.js') }}" defer></script>
+</body>
+</html>

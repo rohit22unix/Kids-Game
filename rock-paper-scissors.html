@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE FUN GAME ZONE - Rock Paper Scissors</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="game-page">
+    <h1>THE FUN GAME ZONE</h1>
+    <p class="tagline">This game zone is exclusively for Shaurya, Vihaan, Nash, Blake, Carter and Aadhyaan - Dedicated to their friendship ❤️❤️❤️</p>
+    <a class="back-link" href="/">Back To Game Select</a>
+
+    <div class="game-box">
+      <h2>Rock Paper Scissors</h2>
+      <p>Choose your move:</p>
+
+      <button id="rpsRock">Rock</button>
+      <button id="rpsPaper">Paper</button>
+      <button id="rpsScissors">Scissors</button>
+
+      <div class="result" id="rpsResult">Let us play!</div>
+    </div>
+  </main>
+
+  <script src="{{ url_for('static', filename='rps.js') }}" defer></script>
+</body>
+</html>
